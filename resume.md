@@ -2,17 +2,17 @@
 [사람인/원티드 입력용 숏버전]
 
 간략소개:
-9년차 모바일 보안 엔지니어. 200여 기업 납품 보안 SDK 설계·운영, AI 위협 탐지 3건 리드. 50만 DL B2C 보안 앱 기술 리드. 현재 AI 보안 영역으로 확장 중.
+9년차 모바일 보안 엔지니어. 200여 기업의 1,000만+ 사용자 보안 SDK 설계·운영, AI 위협 탐지 3건 리드. 50만 DL B2C 보안 앱 기술 리드. 현재 AI 보안 영역으로 확장 중.
 
 자소서 (자유양식 1,000자 이내):
-200여 금융·공공기관에 납품하는 보안 SDK를 메인 담당하며 KISA 백신 보안 성능 인증을 획득했습니다. Frida로 직접 우회 및 공격 PoC를 작성하며 선제 대응하고, Ghidra로 경쟁사 앱을 분석하며 탐지 로직을 개선해왔습니다. 딥페이크 탐지에서는 정확도 95%를 달성했지만 온디바이스 추론 제약으로 클라우드로 전환했고, 보이스피싱 탐지에서는 Recall 99.34%에도 FP Rate 22%를 확인하고 제품화를 보류했습니다. 클라우드 전환 프로젝트에서는 5인 팀의 앱 개발 리드를 맡았습니다. 현재는 ML 기반 악성앱 탐지 시스템을 설계하는 한편, MCP 서버를 직접 개발하면서 프로토콜의 보안 문제를 체감하고 보안 방화벽(mcp-fence)을 만들어 오픈소스로 배포했습니다. 모바일 보안에서 쌓은 경험을, AI 보안이라는 새로운 영역에서 이어가고 있습니다.
+200여 금융·공공기관에 공급되는 보안 SDK를 메인 담당하며 KISA 백신 보안 성능 인증을 획득했습니다. Frida로 직접 우회 및 공격 PoC를 작성하며 선제 대응하고, Ghidra로 경쟁사 앱을 분석하며 탐지 로직을 개선해왔습니다. 딥페이크 탐지에서는 정확도 95%를 달성했지만 온디바이스 추론 제약으로 클라우드로 전환했고, 보이스피싱 탐지에서는 Recall 99.34%에도 FP Rate 22%를 확인하고 제품화를 보류했습니다. 클라우드 전환 프로젝트에서는 5인 팀의 앱 개발 리드를 맡았습니다. 현재는 ML 기반 악성앱 탐지 시스템을 설계하는 한편, MCP 서버를 직접 개발하면서 프로토콜의 보안 문제를 체감하고 보안 방화벽(mcp-fence)을 만들어 오픈소스로 배포했습니다. 모바일 보안에서 쌓은 경험을, AI 보안이라는 새로운 영역에서 이어가고 있습니다.
 -->
 
 # 조영진
 
 ## 간략 소개
 
-9년차 모바일 보안 엔지니어. 200여 금융·공공기관에 납품하는 보안 SDK를 설계·운영하며, AI로 위협 탐지까지 확장해왔습니다.
+9년차 모바일 보안 엔지니어. 200여 금융·공공기관의 1,000만+ 사용자 서비스에 탑재된 보안 SDK를 설계·운영하며, AI로 위협 탐지까지 확장해왔습니다.
 
 50만 다운로드 B2C 보안 앱의 기술 리드를 맡았고, 현재는 보안을 위한 AI에서, AI를 위한 보안으로 영역을 확장하고 있습니다.
 
@@ -59,7 +59,7 @@
 - **담당 역할:** 메인 담당 (Android/iOS SDK, App)
 - **업무 기간:** 2019.04 -- 현재
 - **기술 스택:** Android SDK, Android NDK, iOS SDK, Kotlin, Coroutines, Java, C++, Objective-C, Swift, Frida, Ghidra, jadx, YARA, Jenkins
-- **프로젝트 개요:** 200여 금융·공공기관에 납품하는 모바일 보안 SDK. 1,000만+ 사용자 대상. KISA 백신 보안 성능 인증 획득. 공격자 관점의 리버스 엔지니어링을 통해 탐지 로직을 지속적으로 강화.
+- **프로젝트 개요:** 200여 금융·공공기관의 1,000만+ 사용자 서비스에 탑재된 모바일 보안 SDK. KISA 백신 보안 성능 인증 획득. 공격자 관점의 리버스 엔지니어링을 통해 탐지 로직을 지속적으로 강화.
 
 **주요 업무 및 성과:**
 
@@ -173,32 +173,38 @@
 
 ### 사이드 프로젝트
 
-#### 1. mcp-fence (1인 개발 / 오픈소스)
+#### 1. mcp-fence (1인 설계·개발 · 오픈소스)
 
 - **기술 스택:** TypeScript, MCP, OWASP, npm, GitHub Actions
-- **프로젝트 개요:** nworks(MCP 서버)를 개발하면서 MCP 프로토콜의 보안 문제를 직접 겪어, 탐지 도구가 없어서 직접 만든 보안 프록시. MCP 클라이언트-서버 간 양방향 트래픽을 스캔하여 프롬프트 인젝션, 시크릿 유출, 도구 변조(rug-pull)를 탐지. OWASP MCP Top 10 중 7개 항목 커버. npm 배포.
-- GitHub: https://github.com/yjcho9317/mcp-fence
-- npm: https://www.npmjs.com/package/mcp-fence
+- **프로젝트 개요:** MCP 프로토콜용 보안 프록시. nworks 개발 중 프로토콜 보안 문제를 직접 겪었으나 탐지 도구가 없어 자체 개발. 프롬프트 인젝션, 시크릿 유출, 도구 변조(rug-pull)를 탐지.
+- 양방향 스캐닝(요청+응답), SHA-256 기반 도구 설명 해시 피닝, 정책 엔진(allow/deny + 인자 검증), SQLite 감사 로그 구현.
+- OWASP MCP Top 10 중 9개 항목 커버. npm 배포.
+- [GitHub](https://github.com/yjcho9317/mcp-fence) · [npm](https://www.npmjs.com/package/mcp-fence)
 
-#### 2. aiignore-cli (1인 개발 / 오픈소스)
+#### 2. aiignore-cli (1인 설계·개발 · 오픈소스)
 
 - **기술 스택:** TypeScript, npm, GitHub Actions
-- **프로젝트 개요:** AI 코딩 도구용 ignore 파일 생성 CLI. 바이브 코딩 시 private key 등 민감 정보가 AI에 노출되는 것을 방지. 보안 엔지니어 관점에서 개발.
-- GitHub: https://github.com/yjcho9317/aiignore-cli
-- npm: https://www.npmjs.com/package/aiignore-cli
+- **프로젝트 개요:** AI 코딩 도구용 ignore 파일 생성 CLI.
+- .gitignore처럼 주요 AI 코딩 도구(Cursor, Claude Code 등)의 ignore 파일을 자동 생성.
+- 바이브 코딩 시 private key 등 민감 정보가 AI에 노출되는 것을 방지. 보안 엔지니어 관점에서 개발.
+- [GitHub](https://github.com/yjcho9317/aiignore-cli) · [npm](https://www.npmjs.com/package/aiignore-cli)
 
-#### 3. nworks (1인 개발 / 오픈소스)
+#### 3. nworks (1인 설계·개발 · 오픈소스)
 
 - **기술 스택:** TypeScript, MCP, npm, GitHub Actions
-- **프로젝트 개요:** NAVER WORKS API를 CLI와 MCP 서버로 래핑한 오픈소스 도구. awesome-mcp-servers 등록(PR 머지), Glama AAA 인증 획득.
-- GitHub: https://github.com/yjcho9317/nworks
-- npm: https://www.npmjs.com/package/nworks
+- **프로젝트 개요:** AI 에이전트가 NAVER WORKS(메일·캘린더·메시지 등)를 직접 호출할 수 있게 만든 CLI & MCP Server.
+- NAVER WORKS API를 MCP 프로토콜로 래핑. Service Account vs User OAuth 인증 구조 구현, 에이전트 호출 흐름 정의.
+- awesome-mcp-servers 등록(PR 머지), Glama AAA 인증. 다국어 README(EN/KO/JA), npm 배포.
+- [GitHub](https://github.com/yjcho9317/nworks) · [npm](https://www.npmjs.com/package/nworks)
 
-#### 4. 셀카픽 (1인 개발 / 배포 중)
+#### 4. 셀카픽 (1인 기획·설계·배포 · 운영 중)
 
 - **기술 스택:** Kotlin, Coroutines, Jetpack Compose, MVVM, ML Kit, AdMob
-- **프로젝트 개요:** ML Kit 기반 얼굴 유사도 분석 앱. 기획부터 스토어 배포까지 단독 진행.
-- Google Play: https://play.google.com/store/apps/details?id=com.yjcho.aiphotocleaner
+- **프로젝트 개요:** ML Kit 기반 얼굴 유사도 분석 앱. 사진첩에서 유사 셀카를 자동 그룹핑하고 베스트샷 추천.
+- ML Kit Face Detection 기반 유사도 점수 산출 알고리즘 설계.
+- 유사도 임계값 조정에 따른 정확도-오탐률 트레이드오프 경험.
+- Google AdMob 광고 연동. 기획부터 스토어 배포까지 단독 진행.
+- [Google Play](https://play.google.com/store/apps/details?id=com.yjcho.aiphotocleaner)
 
 ---
 
@@ -222,7 +228,7 @@
 
 ## 자기소개서
 
-라온시큐어에서 9년째 모바일 보안 SDK를 개발해왔습니다. TouchEn mVaccine을 메인으로 담당하며 200여 금융·공공기관에 납품해왔고, 1,000만 이상 사용자가 사용하는 SDK를 운영하며 KISA 백신 보안 성능 인증을 획득했습니다. B2C 앱인 라온 모바일 시큐리티는 50만 다운로드, 평점 4.5를 기록했습니다.
+라온시큐어에서 9년째 모바일 보안 SDK를 개발해왔습니다. TouchEn mVaccine을 메인으로 담당하며 200여 금융·공공기관에 공급, 1,000만 이상 사용자 서비스에 탑재된 SDK를 운영하며 KISA 백신 보안 성능 인증을 획득했습니다. B2C 앱인 라온 모바일 시큐리티는 50만 다운로드, 평점 4.5를 기록했습니다.
 
 보안 SDK를 만드는 일은 방어만으로는 부족합니다. Frida로 직접 우회 및 공격 PoC를 작성하며 선제 대응하고, Ghidra로 경쟁사 앱을 분석하며 탐지 로직을 개선해왔습니다. 룰 기반으로는 한계가 있는 위협에는 AI를 적용했습니다. 딥페이크 탐지에서는 정확도 95%를 달성했지만 온디바이스 추론 제약으로 클라우드로 전환했고, 보이스피싱 탐지에서는 Recall 99.34%에도 FP Rate 22%를 확인하고 제품화를 보류했습니다. 로컬 기반 보안 검사를 클라우드로 전환하는 프로젝트에서는 5인 팀의 앱 개발 리드를 맡아 탐지 패턴 확장성 확보와 과금 구조 전환을 설계했습니다.
 
