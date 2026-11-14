@@ -1,235 +1,174 @@
-<!--
-[사람인/원티드 입력용 숏버전]
+# 조영진 / Mobile Security Engineer
 
-간략소개:
-9년차 모바일 보안 엔지니어. 200여 기업의 1,000만+ 사용자 보안 SDK 설계·운영, AI 위협 탐지 3건 리드. 50만 DL B2C 보안 앱 기술 리드. 현재 AI 보안 영역으로 확장 중.
+> **9년차 Mobile Security Engineer** · **200여 고객사 / 1,000만+ 사용자** 보안 SDK 메인 개발 · **50만+ 다운로드 Android 백신 앱 개발·운영** · 악성앱 탐지·AI 기반 보안 탐지
 
-자소서 (자유양식 1,000자 이내):
-200여 금융·공공기관에 공급되는 보안 SDK를 메인 담당하며 KISA 백신 보안 성능 인증을 획득했습니다. Frida로 직접 우회 및 공격 PoC를 작성하며 선제 대응하고, Ghidra로 경쟁사 앱을 분석하며 탐지 로직을 개선해왔습니다. 딥페이크 탐지에서는 정확도 95%를 달성했지만 온디바이스 추론 제약으로 클라우드로 전환했고, 보이스피싱 탐지에서는 Recall 99.34%에도 FP Rate 22%를 확인하고 제품화를 보류했습니다. 클라우드 전환 프로젝트에서는 5인 팀의 앱 개발 리드를 맡았습니다. 현재는 ML 기반 악성앱 탐지 시스템을 설계하는 한편, MCP 서버를 직접 개발하면서 프로토콜의 보안 문제를 체감하고 보안 방화벽(mcp-fence)을 만들어 오픈소스로 배포했습니다. 모바일 보안에서 쌓은 경험을, AI 보안이라는 새로운 영역에서 이어가고 있습니다.
--->
 
-# 조영진
-
-## 간략 소개
-
-9년차 모바일 보안 엔지니어. 200여 금융·공공기관의 1,000만+ 사용자 서비스에 탑재된 보안 SDK를 설계·운영하며, AI로 위협 탐지까지 확장해왔습니다.
-
-50만 다운로드 B2C 보안 앱의 기술 리드를 맡았고, 현재는 보안을 위한 AI에서, AI를 위한 보안으로 영역을 확장하고 있습니다.
+| | |
+|---|---|
+| **포지션** | Mobile Security Engineer |
+| **직책** | 책임연구원 (AI 연구 2팀) |
+| **소속** | 라온시큐어 (RaonSecure), 2018.04 ~ 현재 |
+| **이메일** | yjcho9317@gmail.com |
+| **포트폴리오** | https://yjcho9317.github.io/security-portfolio |
+| **GitHub** | https://github.com/yjcho9317 |
+| **블로그** | https://velog.io/@yjcho9317 / https://yjcho9317.tistory.com |
+| **병역** | 군필 (육군 병장 만기전역, 2013.02 ~ 2014.11) |
 
 ---
 
-## 스킬
+## 요약
 
-**Security:** Frida (Java/Native 후킹 기반 탐지 우회 검증, 안티프리다 탐지 구현), Ghidra (네이티브 .so 바이너리 분석), jadx, YARA (malware family 식별용 시그니처 룰 작성)
+- **모바일 보안 SDK·앱 개발** — 금융·공공 200여 고객사·1,000만+ 사용자 환경의 Android/iOS SDK 메인 개발. 50만+ 다운로드 Android 백신 앱 기술 리드(기능 개발·구조 개선·운영), E2E 키 입력 보안 Web SDK·macOS 제품 개발.
+- **보안 기술 구현·검증** — 루팅·탈옥·후킹 탐지와 Frida·Ghidra 기반 분석, 악성앱 정적 분석 엔진 개발.
+- **AI 기반 보안 탐지·자동화** — AI 탐지 프로젝트 3건 리드(딥페이크·악성앱·보이스피싱), 딥페이크 탐지 기능 출시, 악성앱 ML 탐지·오탐 개선. 보안 관제(SOC) AI 에이전트 프로젝트 리드 및 플랫폼·ML 직접 구현, 보안 동향 보고 자동화.
+- **AI 모델·에이전트 보안** — 모델 패키지 암호화·서명·무결성 검증 기반 온디바이스 SDK 개발. 개인 오픈소스 MCP 보안 프록시(mcp-fence)로 프롬프트 인젝션·시크릿 유출·도구 변조 탐지.
 
-**Android:** Android SDK, Android NDK/JNI, Kotlin, Java, C++, Jetpack Compose, MVVM, Coroutines + Flow, Room, Hilt, WorkManager
+---
 
-**iOS:** iOS SDK, Swift, Objective-C, Xcode, CocoaPods
+## 기술 스택
 
-**AI/ML:** Python, PyTorch, TensorFlow Lite, MLflow, ML Kit
-
-**Automation & DevOps:** n8n, Docker, Firebase, Git, Jenkins
-
-**Agent Security:** TypeScript, MCP
+- **모바일 SDK·앱 개발** — Kotlin · Java · C/C++ · NDK/JNI · Swift · Objective-C · Public API 하위 호환 · MVVM · Coroutines/Flow · Hilt · Jetpack Compose · WorkManager · AAR/JAR·XCFramework 배포 · Play 정책 대응
+- **모바일 보안 탐지·리버스 엔지니어링** — 루팅·탈옥·후킹·디버깅 탐지 · 앱 위변조·무결성 검증 · 코드 난독화(Allatori·ProGuard/R8)·안티디버깅 · Frida · Ghidra · jadx · apktool
+- **입력 보안·암호화** — E2E(End-to-End) 키 입력 구간 암호화 · AES-256-GCM · RSA-PSS · SHA-256 · Android Keystore
+- **악성앱·AI 탐지** — APK 정적 분석 · YARA · 휴리스틱 · Drebin · PyTorch · TFLite · ONNX Runtime · KoBERT · MLflow · Docker
+- **AI 에이전트 보안** — MCP 요청·응답 검사 · 프롬프트 인젝션·시크릿 유출 탐지 · 도구 설명 무결성 검증
+- **보안 업무 자동화·AI 에이전트** — MCP · Claude Agent SDK · LangGraph · n8n · Python · TypeScript · FastAPI · PostgreSQL
+- **테스트·CI/CD·SAST** — Jenkins · GitHub Actions · JUnit · GoogleTest · XCTest · Sparrow · SonarQube
 
 ---
 
 ## 경력
 
-**라온시큐어** | AI 연구 2팀 | 책임연구원 | 2018.04 -- 현재
+**라온시큐어** · AI 연구 2팀 · 책임연구원 · 2018.04 ~ 현재
 
-- AI 기반 악성앱 탐지 -- 전체/모델 개발 리드 (2026.02 -- 현재)
-- 클라우드 서비스 전환 -- 앱 개발 리드, 5인 팀 (2025.02 -- 2025.10)
-- AI 보이스피싱 탐지 연구 -- 전체/모델 개발 리드, 3인 팀 (2025.09 -- 2025.12)
-- AI 딥페이크 탐지 -- 앱 개발 리드 / 모델 서브, 6인 팀 (2024.04 -- 2024.12)
-- 라온 모바일 시큐리티 앱 설계/운영 (2021.07 -- 현재)
-- TouchEn mVaccine (Android/iOS SDK) 메인 담당 (2019.04 -- 현재)
-- TouchEn nxKey (macOS) 개발 (2019.04 -- 2021.09)
-- TouchEn Transkey / mTranskey (Web SDK) 개발/운영 (2018.10 -- 2021.07)
-
----
-
-## 경력기술서
-
-### 주요 프로젝트
-
-#### 1. TouchEn mVaccine SDK/APP 개발 및 운영
-
-- **소속 회사:** 라온시큐어
-- **담당 역할:** 메인 담당 (Android/iOS SDK, App)
-- **업무 기간:** 2019.04 -- 현재
-- **기술 스택:** Android SDK, Android NDK, iOS SDK, Kotlin, Coroutines, Java, C++, Objective-C, Swift, Frida, Ghidra, jadx, YARA, Jenkins
-- **프로젝트 개요:** 200여 금융·공공기관의 1,000만+ 사용자 서비스에 탑재된 모바일 보안 SDK. KISA 백신 보안 성능 인증 획득. 공격자 관점의 리버스 엔지니어링을 통해 탐지 로직을 지속적으로 강화.
-
-**주요 업무 및 성과:**
-
-- Magisk/RootHide/KernelSU 등 진화하는 루팅 기법 연구/분석 및 탐지 기능 개발. Frida Java/Native 후킹 기반 공격 시뮬레이션으로 탐지 우회 벡터를 발견하고 NDK 레벨 방어 로직 강화. 안티프리다 탐지 구현.
-- 경쟁사 보안 앱 리버스 엔지니어링 — jadx(DEX), Ghidra(네이티브 .so 바이너리)를 통한 탐지 로직 분석 및 벤치마킹.
-- iOS 탈옥 탐지, 원격 탐지, 디버깅 탐지 모듈 개발.
-- FakeCall, BankingTrojan 등 실제 공격 기법의 런타임 후킹 기반 PoC를 작성하여 방어 로직 사전 검증.
-- 원격 탐지: 시스템, KNOX 등의 보안 정책(SandBox 등)을 우회하여 탐지하는 방법 개발.
-- 보이스피싱 악성앱 실시간 탐지 기능 개발.
-- NDK/JNI 기반 네이티브 모듈 개발. 시스템 레벨 탐지 로직 구현.
-- Java→Kotlin 마이그레이션 및 MVVM 재설계. WorkManager/Coroutines 비동기 처리, ANR/메모리 릭 JNI 레벨 추적·해결. Jenkins CI/CD, Firebase 원격 로그 구축.
-- URL Scheme 기반 앱-웹 간 통신 및 AIDL/Bound Service 기반 앱 간 통신 기능 개발.
-- Android 5~16 메이저 버전, 삼성/LG/샤오미/Pixel 호환성 검증. 분기 릴리즈 운영. 플레이스토어 배포 및 업데이트 운영.
-
-관련 링크: https://play.google.com/store/apps/details?id=com.TouchEn.mVaccine.webs
-
-#### 2. AI 기반 딥페이크 영상 탐지
-
-- **소속 회사:** 라온시큐어
-- **담당 역할:** 앱 개발 리드 / 모델 개발 서브 (6인 팀)
-- **업무 기간:** 2024.04 -- 2024.12
-- **기술 스택:** Android SDK, Kotlin, Python, PyTorch, TFLite, i3d, ResNet
-- **프로젝트 개요:** 오픈소스 기반 딥페이크 탐지 모델을 모바일 보안 서비스에 응용. 앱 개발을 메인으로, 모델 추가 학습/튜닝을 서브로 담당.
-
-**주요 업무 및 성과:**
-
-- 자체 데이터셋 구축으로 동양인 탐지 정확도 65%→95% 달성.
-- TFLite 양자화(FP32→FP16→INT8) 적용 후 온디바이스 추론 성능과 MediaProjection 프레임 캡처 제약(720p, 30fps 미달)을 측정하여 클라우드 비동기 아키텍처로 전환. 측정 데이터를 팀에 공유해 모델 담당자·기획과 합의 후 방향 확정.
-- 라온 모바일 시큐리티 앱(50만 다운로드)에 탑재.
-- 본 경험을 이어 온디바이스 딥페이크 탐지 AI SDK 개발 진행 중.
-
-#### 3. AI 기반 보이스피싱 탐지 연구
-
-- **소속 회사:** 라온시큐어
-- **담당 역할:** 전체/모델 개발 리드 (3인 팀)
-- **업무 기간:** 2025.09 -- 2025.12
-- **기술 스택:** KoBERT, 경량 LLM, Python, NLP
-- **프로젝트 개요:** 보이스피싱 통화를 AI로 실시간 탐지하는 연구. Recall 99.34%를 달성했으나 실서비스 적용에는 오탐이 많아 제품화 보류.
-
-**주요 업무 및 성과:**
-
-- 3인 팀 구성 및 기획부터 프로토타입 개발까지 전체 리드.
-- KoBERT 기반 모델과 경량 LLM 모델을 통한 실시간 탐지 파이프라인 설계. Recall 99.34% 기록.
-- 데이터 불균형으로 FP Rate 22%(정상 통화 5건 중 1건 오탐) 확인. 오탐률을 위험한 수치로 보고 체감 가능한 형태로 정리해 팀·상위 보고에 공유, 합의를 거쳐 제품화 보류 결정.
-- 후속 방향으로 정상 대화 데이터 보강, 합성 데이터 보강 및 Hard Negative Mining 전략을 제안.
-
-#### 4. AI 기반 악성앱 탐지
-
-- **소속 회사:** 라온시큐어
-- **담당 역할:** 전체/모델 개발 리드
-- **업무 기간:** 2026.02 -- 현재
-- **기술 스택:** Python, PyTorch, MLflow, YARA, Docker, Android
-- **프로젝트 개요:** 시그니처 기반 탐지의 한계(제로데이 대응 불가, 난독화/리패키징 우회에 취약)를 해결하기 위해, ML 모델 기반 탐지 시스템을 설계/개발 중.
-
-**주요 업무 및 성과:**
-
-- APK 정적 분석 기반 특징 추출 파이프라인 설계 및 ML 모델 학습 아키텍처 구축. YARA로 known malware를 선탐지하고, 미탐지 샘플을 ML 모델로 분류하는 2단계 탐지 구조 설계.
-- MLflow 실험 추적 구조까지 구축. 모델 레지스트리·FastAPI 서빙·GitHub Actions CI/CD는 PoC 수준에서 설계를 고정해둔 상태. 현재 악성앱 샘플 수집과 모델 학습을 진행하며 단계적으로 붙여나가는 중. Docker 기반 학습 환경 구성.
-- 난독화/리패키징 기반 adversarial evasion을 고려한 모델 robustness 검증 설계 중.
-
-#### 5. 라온 모바일 시큐리티 앱 개발 및 운영
-
-- **소속 회사:** 라온시큐어
-- **담당 역할:** 개발 및 운영, 기술 리드
-- **업무 기간:** 2021.07 -- 현재
-- **기술 스택:** Kotlin, Coroutines + Flow, Room, Hilt, MVVM, Firebase Crashlytics, Firebase Analytics
-- **프로젝트 개요:** B2C 모바일 보안 서비스 앱. 10가지 이상 보안 기능을 하나의 앱에서 제공.
-
-**주요 업무 및 성과:**
-
-- 기능 설계 및 개발 담당. 신규 기능(딥페이크 탐지 등) 도입 시 기술 검토 및 아키텍처 결정.
-- 스미싱 문자 패턴화/정규화를 통한 실시간 탐지 기능 개발.
-- 50만 다운로드, 1,000명+ 평가, 평점 4.5 기록.
-- MVVM 리팩토링. Coroutines + Flow, Room, Hilt(DI) 선제 도입.
-- 플레이스토어 배포/업데이트 운영.
-
-관련 링크: https://play.google.com/store/apps/details?id=com.raonsecure.mobile.security
-
-#### 6. 클라우드 서비스 전환
-
-- **소속 회사:** 라온시큐어
-- **담당 역할:** 앱 개발 리드 (5인 팀)
-- **업무 기간:** 2025.02 -- 2025.10
-- **기술 스택:** Android SDK, Java, Kotlin
-- **프로젝트 개요:** 기존 로컬 기반 보안 검사를 클라우드 기반으로 전환. 라이선스 기반 수익 구조에서 사용량 기반 과금 구조로의 전환을 목표로 설계.
-
-**주요 업무 및 성과:**
-
-- 로컬 기반 호출에서 클라우드 기반으로 아키텍처를 전환.
-- 로컬 DB 용량 제약 제거로 검사 가능한 악성앱 탐지 패턴 5배 이상 확장 가능한 구조로 설계.
-- 기존 CDN 기반 패턴 배포 대비 서버 비용 절감.
-- 실제 사용 횟수 기반 집계 및 통계 수집 구조 설계.
+- Raon-AI-SOC · 프로젝트 리드 / 플랫폼·ML 개발 (2026.09 ~ 진행 중)
+- KISA 온디바이스 딥페이크 탐지 SDK 과제 · SDK 설계·개발 메인 (2026.04 ~ 2026.10)
+- 보안 동향 보고서 AI 에이전트 · 1인 설계·개발 및 사내 운영 (2026.02 ~ 현재)
+- 악성앱 탐지 AI · 개발 리드(모델 포함) (2026.02 ~ 2026.08)
+- 보이스피싱 탐지 AI · 개발 리드(모델 포함), 3인 팀 (2025.09 ~ 2025.12)
+- 클라우드 서비스 전환 · 앱 개발 리드 (2025.02 ~ 2025.10)
+- 딥페이크 탐지 AI · 앱 개발 리드 (2024.04 ~ 2024.12)
+- 라온 모바일 시큐리티 · 기술 리드 / Android 앱 개발·운영 (2021.07 ~ 현재)
+- TouchEn mVaccine · Android/iOS SDK 메인 개발자 (2019.04 ~ 현재)
+- TouchEn nxKey · macOS 보안 키보드 개발 (2019.04 ~ 2021.09)
+- TouchEn Transkey / mTranskey · Web SDK 개발·운영 (2018.10 ~ 2021.07)
 
 ---
 
-### 기타 프로젝트
+## 메인 프로젝트
 
-#### 1. TouchEn Transkey / mTranskey -- Web SDK 개발 및 운영
+#### 1. TouchEn mVaccine SDK — 모바일 백신·악성앱 탐지
+- **역할·기간:** Android/iOS SDK 메인 개발자 · 2019.04 ~ 현재
+- **규모:** 금융·공공 **200여 고객사 / 1,000만+ 사용자** · Android 5~16 · OEM 4사 · 행정안전부 폐쇄망 백신 앱 공급 참여(NIA 기술검증)
+- **핵심 성과:**
+  - **악성앱 정적 분석 엔진** — 약 **40만 개 앱** 수집·분석, 휴리스틱·YARA 정적 분석 엔진 개발. 적용 백신의 KISA 성능평가 악성앱 탐지율 **87%**.
+  - **루팅·후킹 탐지·우회 검증** — Magisk·KernelSU 루팅, Frida 후킹 탐지(안티프리다) 구현. Frida 기반 자사 탐지 우회 검증, NDK 방어 로직 보강. Android 샌드박스 제약 내 원격 제어 탐지.
+  - **iOS 탈옥 탐지** — Dopamine RootHide 환경에서 기존 탐지가 놓친 탈옥 흔적 탐지 로직 개발·배포. iOS 원격 제어·디버깅 탐지 모듈 개발.
+  - **리버스 엔지니어링** — Ghidra·jadx·Frida로 타사 보안 앱 정·동적 분석, FakeCall·BankingTrojan 공격 기법 PoC 재현으로 방어 로직 검증.
+  - **업데이트 무결성** — 패턴·엔진 분리 갱신, 설치 전후 무결성 검증. 비원자적 파일 교체로 인한 검증 실패(운영 환경 약 **0.3%**)를 fsync·원자적 rename으로 해결.
+  - **SDK 보호·빌드** — SDK 코드·NDK 모듈 난독화·안티디버깅, Jenkins 빌드 서명·무결성 처리 자동화.
+  - **SDK 구조 개선** — Java→Kotlin 점진 전환, core·detection·ui 멀티모듈 분리.
+  - **SDK 배포** — Android AAR(.so 포함)·JAR(.so 별도), iOS XCFramework 배포.
+  - **클라우드 전환** — 5인 앱 개발팀 리드. 로컬 검사의 클라우드 전환, 패턴 DB **5배 이상 확장 가능한 구조 설계**.
+- **링크:** https://play.google.com/store/apps/details?id=com.TouchEn.mVaccine.webs
 
-- **업무 기간:** 2018.10 -- 2021.07
-- **기술 스택:** JavaScript, Java Servlet, REST API
-- 웹 기반 보안 키보드 솔루션. 금융/공공기관 대상. 세션 미사용 통신 개발, RESTful API 설계/제공.
+#### 2. 라온 모바일 시큐리티 — Android 백신 앱 개발·운영
+- **역할·기간:** 기술 리드 / Android 앱 개발·운영 · 2021.07 ~ 현재
+- **규모:** **Google Play 50만+ 다운로드 / 평점 4.5** · 악성앱·스미싱·딥페이크 등 10가지 이상 보안 기능
+- **핵심 성과:**
+  - **기술 리드** — 신규 기능 기술 검토·아키텍처 결정.
+  - **앱 보호** — 앱 서명 해시 기반 위변조 검증, Android Keystore 키 보호.
+  - **스미싱 탐지** — 문자 패턴화·정규화 기반 실시간 스미싱 탐지 개발.
+  - **앱 구조 개선** — Thread/RxJava → 화면 단위 MVVM·Coroutines/Flow·Hilt 점진 전환. 기존 XML 유지, 신규 화면 Jetpack Compose 적용.
+  - **Play 정책·OS 제약 대응(mVaccine·라온 앱)** — QUERY_ALL_PACKAGES 없이 `<queries>` 기반 조회 범위 확대. SMS 권한 정책·targetSdk 상향·포그라운드 서비스 타입·백그라운드 제한·OEM 배터리 최적화 대응.
+  - **AI 기능 출시·2024** — 딥페이크 영상 업로드·URL 입력·탐지 결과/랭킹 화면 구현·출시.
+  - **서비스 운영** — Google Play 정기 배포, Firebase Crashlytics/Analytics 모니터링 및 오류·사용 지표·사용자 리뷰 기반 개선.
+- **링크:** https://play.google.com/store/apps/details?id=com.raonsecure.mobile.security
 
-#### 2. TouchEn nxKey -- macOS App 개발
+#### 3. 딥페이크 탐지 AI — 서비스 출시
+- **역할·기간:** 앱 개발 리드 / 모델 개발 참여 · 6인 팀 · 2024.04 ~ 2024.12
+- **핵심 성과:**
+  - **구조 전환·서비스 출시** — 실기기 성능 검증 후 온디바이스 → 클라우드 비동기 구조 전환, **50만+ 다운로드** 라온 모바일 시큐리티의 탐지 기능으로 출시.
+  - **모델 개발·성능 개선** — 자체 데이터셋 구축·모델 튜닝 참여. 동양인 얼굴 영상 탐지 정확도 **65% → 95%**(내부 검증셋).
 
-- **업무 기간:** 2019.04 -- 2021.09
-- **기술 스택:** Objective-C, C++, macOS DriverKit
-- macOS용 보안 키보드 솔루션. Hooking Daemon 개발, macOS DriverKit 기반 가상 키 발생 기능 구현.
+#### 4. 악성앱 탐지 AI — ML 기반 정적 탐지
+- **역할·기간:** 개발 리드(모델 포함) · 2026.02 ~ 2026.08
+- **핵심 성과:**
+  - **모델 선정** — Drebin·APIGraph·DexRay·DetectBERT·MaMaDroid·MalScan 6종 비교 실험 후 Drebin 선정.
+  - **2단계 탐지 구조** — YARA 선탐지 후 미탐지 샘플을 ML로 분류하는 2단계 탐지 구현.
+  - **오탐 개선** — 2012~2017년 악성앱 1.8만 건 추가 수집·재학습. 최신 악성앱 탐지율 **98.37%** 유지(자체 평가), 구형 정상 앱 오탐률 **32.18% → 10.75%**, 신형 정상 앱 **1.16% → 1.00%**.
+  - **평가 방식** — 랜덤 분할의 성능 과대평가 확인 후 수집 시점 기준 데이터 분할로 전환.
+
+#### 5. KISA 온디바이스 딥페이크 탐지 SDK 과제 — 모델 암호화·검증·배포
+- **역할·기간:** SDK 설계·개발 메인 / 모델 경량화 연구 참여 · 3사 협업 · 2026.04 ~ 2026.10
+- **핵심 성과:**
+  - **모델 보호·배포** — 설정·암호화 모델·서명 단일 패키지 구성(AES-256-GCM·RSA-PSS). SHA-256 전체 검증 후 교체, 검증 실패 시 기존 모델 유지. SDK 재배포 없이 모델 교체.
+  - **공통 추론 코어** — Kotlin/Swift 플랫폼 인터페이스 분리, 전·후처리·추론 C++ 공통 코어 구현.
+  - **모델 최초 설치 최적화** — 모델 최초 설치 **14.8초 → 0.3초**. 중복 복호화 제거, 무결성 검증 유지.
+  - **서비스 앱 모델 교체 검증** — 라온 모바일 시큐리티 연동, OTA 모델 교체·재시작·오프라인 동작 검증.
+  - **출력 검증·회귀 테스트** — 협력사 참조 구현 대비 출력 오차 **1e-5 이하**(얼굴 검출 박스 고정 조건). C++ 회귀 테스트 257건, 실기기 테스트 70건 이상, iOS XCTest 130건 이상.
+  - **단말 호환성** — ARM32 SIGBUS 원인을 ONNX Runtime 그래프 최적화로 특정, 32비트에서 해당 최적화 비활성화로 해결.
+  - **모델 경량화 연구** — 양자화·지식 증류 연구 참여.
+
+#### 6. Raon-AI-SOC — 보안 관제 AI 에이전트 (진행 중)
+- **역할·기간:** 프로젝트 리드 / 플랫폼·ML 영역 설계·개발 · 2026.09 ~ 진행 중
+- **핵심 성과:**
+  - **개요** — AI 에이전트 기반 내부 보안 관제 업무 자동화 — 악성앱 수집·분석, 탐지 룰·ML 모델 개선, 보안 동향 보고.
+  - **에이전트 플랫폼** — MCP 에이전트 연동·오케스트레이터·태스크 관리·실행 이력 기록 구현.
+  - **운영 작업 승인** — 룰·모델 배포 등 운영 반영 작업에 승인 절차 적용. 에이전트의 분석·제안과 운영 반영 분리.
+  - **ML 에이전트** — 악성앱 피처 추출·모델 학습·기존 모델 비교 평가·배포 제안 흐름 구현. **전체 시스템 통합 진행 중**.
+
+#### 7. 보안 동향 보고서 AI 에이전트 — 사내 운영 중
+- **역할·기간:** 1인 설계·개발 / 사내 운영 · 2026.02 ~ 현재 · LangGraph · n8n · Python
+- **핵심 성과:**
+  - **보고서 자동화** — 200여 고객사 대상 월간 보안 동향 보고서 자동화. 기존 수작업 **2~3일**의 리서치·작성·검증·수정을 단계별 에이전트로 구성, 검증 실패 항목만 재생성.
+  - **독립 구축·사내 운영** — Raon-AI-SOC와 별도 구축·사내 운영.
 
 ---
 
-### 사이드 프로젝트
+## 기타 프로젝트
 
-#### 1. mcp-fence (1인 설계·개발 · 오픈소스)
+#### 보이스피싱 탐지 AI
+- **역할·기간·기술:** 개발 리드(모델 포함) · 3인 팀 · 2025.09 ~ 2025.12 · KoBERT · 경량 LLM · STT · INT8 · Android
+- **리드** — 팀 구성·기획·프로토타입 개발 총괄.
+- **탐지 연구** — STT → KoBERT·경량 LLM 실시간 탐지 구현·평가, 연구 단계에서 종료.
+- **모델 경량화·실기기 추론** — KoBERT INT8 양자화로 **351MB → 89MB**, 재현율 유지. Android 실기기 추론 0.39초.
+- **출시 판단** — 재현율 99.34%·정상 통화 오탐률 22%로 제품 기준 미충족, 출시 보류 제안.
 
-- **기술 스택:** TypeScript, MCP, OWASP, npm, GitHub Actions
-- **프로젝트 개요:** MCP 프로토콜용 보안 프록시. nworks 개발 중 프로토콜 보안 문제를 직접 겪었으나 탐지 도구가 없어 자체 개발. 프롬프트 인젝션, 시크릿 유출, 도구 변조(rug-pull)를 탐지.
-- 양방향 스캐닝(요청+응답), SHA-256 기반 도구 설명 해시 피닝, 정책 엔진(allow/deny + 인자 검증), SQLite 감사 로그 구현.
-- OWASP MCP Top 10 중 9개 항목 커버. npm 배포.
-- [GitHub](https://github.com/yjcho9317/mcp-fence) · [npm](https://www.npmjs.com/package/mcp-fence)
+#### TouchEn Transkey / mTranskey — Web SDK
+- **역할·기간·기술:** 개발·운영 · 2018.10 ~ 2021.07 · JavaScript · Java · Servlet/JSP · REST API
+- 금융·공공기관용 E2E(End-to-End) 키 입력 구간 암호화 웹 보안 키보드 SDK 개발·운영. 세션 미사용 통신·REST API 설계, 웹 접근성·패턴 잠금·반응형 UI 구현.
 
-#### 2. aiignore-cli (1인 설계·개발 · 오픈소스)
+#### TouchEn nxKey — macOS App
+- **역할·기간·기술:** 개발 · 2019.04 ~ 2021.09 · Objective-C · C++ · macOS DriverKit
+- E2E 키 입력 보호를 지원하는 macOS 보안 키보드 개발. Hooking Daemon·DriverKit 기반 가상 키 입력 기능 구현.
 
-- **기술 스택:** TypeScript, npm, GitHub Actions
-- **프로젝트 개요:** AI 코딩 도구용 ignore 파일 생성 CLI.
-- .gitignore처럼 주요 AI 코딩 도구(Cursor, Claude Code 등)의 ignore 파일을 자동 생성.
-- 바이브 코딩 시 private key 등 민감 정보가 AI에 노출되는 것을 방지. 보안 엔지니어 관점에서 개발.
-- [GitHub](https://github.com/yjcho9317/aiignore-cli) · [npm](https://www.npmjs.com/package/aiignore-cli)
+---
 
-#### 3. nworks (1인 설계·개발 · 오픈소스)
+## 개인 프로젝트
 
-- **기술 스택:** TypeScript, MCP, npm, GitHub Actions
-- **프로젝트 개요:** AI 에이전트가 NAVER WORKS(메일·캘린더·메시지 등)를 직접 호출할 수 있게 만든 CLI & MCP Server.
-- NAVER WORKS API를 MCP 프로토콜로 래핑. Service Account vs User OAuth 인증 구조 구현, 에이전트 호출 흐름 정의.
-- awesome-mcp-servers 등록(PR 머지), Glama AAA 인증. 다국어 README(EN/KO/JA), npm 배포.
-- [GitHub](https://github.com/yjcho9317/nworks) · [npm](https://www.npmjs.com/package/nworks)
+#### mcp-fence — MCP 보안 프록시
+- 1인 설계·개발 · 오픈소스·npm 배포 · TypeScript · MCP
+- MCP 도구 호출의 요청·응답을 검사하는 양방향 보안 프록시. 프롬프트 인젝션·시크릿 유출·도구 변조 탐지, 도구 설명 무결성 검증, 정책 기반 차단.
+- 탐지 패턴 **56개**. OWASP MCP Top 10 중 9개 위험 항목에 자체 탐지·방어 기능 매핑. 자동화 테스트 1,426건.
+- **링크:** https://github.com/yjcho9317/mcp-fence
 
-#### 4. 셀카픽 (1인 기획·설계·배포 · 운영 중)
-
-- **기술 스택:** Kotlin, Coroutines, Jetpack Compose, MVVM, ML Kit, AdMob
-- **프로젝트 개요:** ML Kit 기반 얼굴 유사도 분석 앱. 사진첩에서 유사 셀카를 자동 그룹핑하고 베스트샷 추천.
-- ML Kit Face Detection 기반 유사도 점수 산출 알고리즘 설계.
-- 유사도 임계값 조정에 따른 정확도-오탐률 트레이드오프 경험.
-- Google AdMob 광고 연동. 기획부터 스토어 배포까지 단독 진행.
-- [Google Play](https://play.google.com/store/apps/details?id=com.yjcho.aiphotocleaner)
+#### nworks — NAVER WORKS MCP 서버
+- 1인 설계·개발 · 오픈소스·npm 배포 · TypeScript · MCP · OAuth
+- NAVER WORKS Mail·Calendar·Message API를 MCP 도구로 제공. Service Account·사용자 OAuth 인증 분리. awesome-mcp-servers 등재.
+- **링크:** https://github.com/yjcho9317/nworks
 
 ---
 
 ## 학력
 
-**신한대학교(4년제)** | 컴퓨터공학전공 | 편입/졸업 | 2015.03 -- 2018.08
-- 졸업작품: 비콘 기반의 맞춤형 스마트 홈 서비스 (융복합지식학회 우수논문상 수상)
+**신한대학교** · 컴퓨터공학 전공 · 2015.03 ~ 2018.08 졸업 (편입, 4.22 / 4.5)
 
-**신흥대학교(2/3년제)** | 웹프로그래밍전공 | 수료 | 2012.03 -- 2015.02
-
----
-
-## 자격/수상
-
-| 연도 | 항목 | 발급 |
-|------|------|------|
-| 2017.08 | 정보처리기사 | 한국산업인력공단 |
-| 2017.10 | 2017년도 융복합지식학회 추계학술대회 논문 발표 우수논문상 | 융복합지식학회 |
+**신흥대학교** · 웹프로그래밍 전공 · 2012.03 ~ 2015.02 수료 (3.95 / 4.5)
 
 ---
 
-## 자기소개서
+## 자격증 · 수상
 
-라온시큐어에서 9년째 모바일 보안 SDK를 개발해왔습니다. TouchEn mVaccine을 메인으로 담당하며 200여 금융·공공기관에 공급, 1,000만 이상 사용자 서비스에 탑재된 SDK를 운영하며 KISA 백신 보안 성능 인증을 획득했습니다. B2C 앱인 라온 모바일 시큐리티는 50만 다운로드, 평점 4.5를 기록했습니다.
-
-보안 SDK를 만드는 일은 방어만으로는 부족합니다. Frida로 직접 우회 및 공격 PoC를 작성하며 선제 대응하고, Ghidra로 경쟁사 앱을 분석하며 탐지 로직을 개선해왔습니다. 룰 기반으로는 한계가 있는 위협에는 AI를 적용했습니다. 딥페이크 탐지에서는 정확도 95%를 달성했지만 온디바이스 추론 제약으로 클라우드로 전환했고, 보이스피싱 탐지에서는 Recall 99.34%에도 FP Rate 22%를 확인하고 제품화를 보류했습니다. 로컬 기반 보안 검사를 클라우드로 전환하는 프로젝트에서는 5인 팀의 앱 개발 리드를 맡아 탐지 패턴 확장성 확보와 과금 구조 전환을 설계했습니다.
-
-현재는 ML 기반 악성앱 탐지 시스템을 설계하는 한편, AI 에이전트 보안 영역으로 확장하고 있습니다. MCP 서버(nworks)를 직접 개발하면서 프로토콜의 보안 문제를 체감했고, 이를 탐지하는 보안 방화벽(mcp-fence)을 만들어 오픈소스로 배포했습니다. 모바일 보안에서 쌓은 경험을, AI 보안이라는 새로운 영역에서 이어가고 있습니다.
+- 정보처리기사 · 한국산업인력공단 · 2017.08
+- 융복합지식학회 추계학술대회 우수논문상 · 2017.10
