@@ -59,7 +59,7 @@ GitHub: https://github.com/yjcho9317
 · Android 런타임 탐지 — 디버깅·Xposed·에뮬레이터 탐지 구현.
 · iOS 탈옥 탐지 — Dopamine RootHide 환경에서 기존 탐지가 놓친 탈옥 흔적 탐지 로직 개발·배포. iOS 원격 제어·디버깅 탐지 모듈 개발.
 · 리버스 엔지니어링 — Ghidra·jadx·Frida로 보안 앱 정·동적 분석. FakeCall·뱅킹 악성앱 공격 기법 PoC 재현, 일부를 방어 로직에 반영.
-· 업데이트 무결성 — 패턴·엔진 분리 갱신, 설치 전후 무결성 검증. 파일 교체 중 발생한 검증 실패를 fsync·원자적 rename으로 해결.
+· 업데이트 무결성·안정성 — 패턴·엔진 분리 갱신, 설치 전후 무결성 검증. 파일 교체 중 발생한 검증 실패를 fsync·원자적 rename으로 해결.
 · SDK 보호·빌드 보안 — SDK 코드·NDK 모듈 난독화·안티디버깅, Jenkins 빌드 서명·무결성 처리 자동화. 고객사 모의해킹·취약점 진단 결과 대응.
 · SDK 구조 개선·리팩토링 — Java→Kotlin 점진 전환, core·detection·ui 멀티모듈 분리.
 · SDK 배포 — Android AAR·JAR, iOS XCFramework 배포.
@@ -72,9 +72,9 @@ GitHub: https://github.com/yjcho9317
 - 규모: Google Play 50만+ 다운로드 / 평점 4.5 · 악성앱·스미싱·딥페이크 등 10가지 이상 보안 기능
 - 기술: Kotlin · MVVM · Coroutines/Flow · Hilt · Jetpack Compose · Android Keystore · Firebase Crashlytics/Analytics
 - 핵심 성과
-· 앱 보호 — 앱 서명 해시 기반 위변조 검증, Android Keystore 키 보호.
 · 스미싱 탐지 — 문자 정규화·패턴 매칭 기반 실시간 스미싱 탐지 개발.
 · AI 기능 출시(2024) — 딥페이크 영상 업로드·URL 입력·탐지 결과/랭킹 화면 구현·출시.
+· 앱 보호 — 앱 서명 해시 기반 위변조 검증, Android Keystore 키 보호.
 · Play 정책·OS 제약 대응(mVaccine·라온 앱) — QUERY_ALL_PACKAGES 없이 <queries> 기반 조회 범위 확대. SMS 권한 정책·targetSdk 상향·포그라운드 서비스 타입·백그라운드 제한·OEM 배터리 최적화 대응.
 · SDK 선택 연동 — mVaccine 멀티모듈 기반 탐지 기능 선택 연동.
 · 앱 구조 개선·리팩토링 — Thread/RxJava → 화면 단위 MVVM·Coroutines/Flow·Hilt 점진 전환. 기존 XML 유지, 신규 화면 Jetpack Compose 적용.
@@ -100,12 +100,12 @@ GitHub: https://github.com/yjcho9317
 · 모델 개발·성능 개선 — 자체 데이터셋 구축·모델 튜닝 참여. 동양인 얼굴 영상 탐지 정확도 65% → 95%(내부 검증셋).
 · 후속 SDK 설계 반영 — 실기기에서 확인한 온디바이스 제약을 2026년 KISA SDK 설계에 반영.
 
-5. KISA 온디바이스 딥페이크 탐지 SDK 과제 — 모델 암호화·검증·배포
+5. KISA 온디바이스 딥페이크 탐지 SDK 과제 — 온디바이스 탐지 SDK·모델 보호
 - 역할·기간: SDK 설계·개발 메인(모델 경량화 연구 참여) · 3사 협업 · 2026.04 ~ 2026.10
 - 기술: Kotlin · Swift · C++ · NDK/JNI · ONNX Runtime · AES-256-GCM · RSA-PSS
 - 핵심 성과
-· 모델 보호·배포 — AES-256-GCM 암호화·RSA-PSS 서명 모델 패키지 구성, 무결성 검증 후 SDK 재배포 없이 교체(라온 모바일 시큐리티 연동 검증).
 · 공통 추론 코어 — Kotlin/Swift 플랫폼 인터페이스 분리, 전·후처리·추론 C++ 공통 코어 구현.
+· 모델 보호·배포 — AES-256-GCM 암호화·RSA-PSS 서명 모델 패키지 구성, 무결성 검증 후 SDK 재배포 없이 교체(라온 모바일 시큐리티 연동 검증).
 · 모델 최초 설치 최적화 — 14.8초 → 0.3초. 중복 복호화 제거, 무결성 검증 유지.
 · 출력 검증·회귀 테스트 — 협력사 참조 구현 대비 출력 오차 0.00001 이하(동일 얼굴 영역 입력 기준). C++ 회귀 테스트 257건, 실기기 테스트 70건 이상, iOS XCTest 130건 이상.
 · 단말·런타임 호환성 — NNAPI 드라이버 크래시·ARM32 SIGBUS 해결, 16KB 페이지 크기 대응.
